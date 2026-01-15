@@ -1,0 +1,72 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Swizzl_POS.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="API_URL" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="ONLINE_CONFIG_URL" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="DARK_MODE" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="AUTO_UPDATE" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="AUTO_CHECK_UPDATE" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="LOCALE" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="API_ENDPOINT" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="API_KEY" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="LAST_UPDATE" Type="System.DateTime" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="THEME" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Green</Value>
+    </Setting>
+    <Setting Name="ONLINE_CONFIG_ENABLED" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="IS_SETUP" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="LAST_ONLINE_CONFIG" Type="System.DateTime" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="DEFAULT_STORE" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">0</Value>
+    </Setting>
+    <Setting Name="MIN_CARD_NUM" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">1</Value>
+    </Setting>
+    <Setting Name="MAX_CARD_NUM" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">999999999</Value>
+    </Setting>
+    <Setting Name="DEFAULT_DEVICE_CODE" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">POS</Value>
+    </Setting>
+    <Setting Name="SWIZZL_ONLINE_CONFIG_PATH" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">swizzl_online_config</Value>
+    </Setting>
+    <Setting Name="SWIZZL_ONLINE_CONFIG_BLOCK_START" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">{{START}}</Value>
+    </Setting>
+    <Setting Name="SWIZZL_ONLINE_CONFIG_BLOCK_STOP" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">{{STOP}}</Value>
+    </Setting>
+    <Setting Name="THERMAL_PRINTER_URI" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="PRINT_AFTER_TRANSACTION" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

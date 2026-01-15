@@ -1,0 +1,546 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BTN_ABOUT" xml:space="preserve">
+    <value>Πληροφορίες</value>
+  </data>
+  <data name="BTN_CANCEL" xml:space="preserve">
+    <value>Ακύρωση</value>
+  </data>
+  <data name="BTN_CREATE_CUSTOMER" xml:space="preserve">
+    <value>Δημιουργία</value>
+  </data>
+  <data name="BTN_CUSTOMER_START_TRANSACTION" xml:space="preserve">
+    <value>Έναρξη Συναλλαγής</value>
+  </data>
+  <data name="BTN_EXIT" xml:space="preserve">
+    <value>Έξοδος</value>
+  </data>
+  <data name="BTN_FIND_CUSTOMER" xml:space="preserve">
+    <value>Εύρεση Πελάτη</value>
+  </data>
+  <data name="BTN_FINISH" xml:space="preserve">
+    <value>Τέλος</value>
+  </data>
+  <data name="BTN_FINISH_TRANSACTION" xml:space="preserve">
+    <value>Ολοκλήρωση</value>
+  </data>
+  <data name="BTN_LAST_TRANSACTIONS" xml:space="preserve">
+    <value>Τελευταίες Συναλλαγές</value>
+  </data>
+  <data name="BTN_LOGIN" xml:space="preserve">
+    <value>Είσοδος</value>
+  </data>
+  <data name="BTN_LOGOUT" xml:space="preserve">
+    <value>Αποσύνδεση</value>
+  </data>
+  <data name="BTN_NEW_CUSTOMER" xml:space="preserve">
+    <value>Νέος Πελάτης</value>
+  </data>
+  <data name="BTN_NEW_TRANSACTION" xml:space="preserve">
+    <value>Νέα Συναλλαγή</value>
+  </data>
+  <data name="BTN_NEXT" xml:space="preserve">
+    <value>Επόμενο</value>
+  </data>
+  <data name="BTN_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BTN_PREVIOUS" xml:space="preserve">
+    <value>Προηγούμενο</value>
+  </data>
+  <data name="BTN_PRINT_TRANSACTION_ZETA" xml:space="preserve">
+    <value>Εκτύπωση Συναλλαγών Ημέρας</value>
+  </data>
+  <data name="BTN_RELOAD_PRINTERS" xml:space="preserve">
+    <value>Ανανέωση Λίστας Εκτυπωτών</value>
+  </data>
+  <data name="BTN_RESET_USER_SETTINGS" xml:space="preserve">
+    <value>Επαναφορά</value>
+  </data>
+  <data name="BTN_SAVE" xml:space="preserve">
+    <value>Αποθήκευση</value>
+  </data>
+  <data name="BTN_SEARCH" xml:space="preserve">
+    <value>Αναζήτηση</value>
+  </data>
+  <data name="BTN_SEARCH_CUSTOMER" xml:space="preserve">
+    <value>Αναζήτηση Πελάτη</value>
+  </data>
+  <data name="BTN_SETTINGS" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="BTN_SET_FILTER" xml:space="preserve">
+    <value>Ρύθμιση Φίλτρου</value>
+  </data>
+  <data name="BTN_TOGGLE_PRINT_AFTER_TRANSACTION" xml:space="preserve">
+    <value>Αυτόματη Εκτύπωση Συναλλαγών</value>
+  </data>
+  <data name="CURRENT_LOCALE" xml:space="preserve">
+    <value>Ελληνικά</value>
+  </data>
+  <data name="DIALOG_HEADER_ENTER_CARD" xml:space="preserve">
+    <value>Κάρτα</value>
+  </data>
+  <data name="DIALOG_MESSAGE_ENTER_CARD" xml:space="preserve">
+    <value>Σκανάρετε μια κάρτα ή εισάγετέ την στο πλαίσιο παρακάτω.</value>
+  </data>
+  <data name="TXT_ADDRESS" xml:space="preserve">
+    <value>Διεύθυνση</value>
+  </data>
+  <data name="TXT_ADDRESS_INFORMATION" xml:space="preserve">
+    <value>Διεύθυνση</value>
+  </data>
+  <data name="TXT_API_ENDPOINT" xml:space="preserve">
+    <value>API Endpoint</value>
+  </data>
+  <data name="TXT_API_KEY" xml:space="preserve">
+    <value>API Key</value>
+  </data>
+  <data name="TXT_API_URL" xml:space="preserve">
+    <value>API Url</value>
+  </data>
+  <data name="TXT_APPEARANCE" xml:space="preserve">
+    <value>Εμφάνιση</value>
+  </data>
+  <data name="TXT_AUTO_UPDATE" xml:space="preserve">
+    <value>Αυτόματη Ενημέρωση</value>
+  </data>
+  <data name="TXT_CARD" xml:space="preserve">
+    <value>Κάρτα</value>
+  </data>
+  <data name="TXT_CARD_INFORMATION" xml:space="preserve">
+    <value>Στοιχεία Κάρτας</value>
+  </data>
+  <data name="TXT_CAR_SIGN" xml:space="preserve">
+    <value>Πινακίδα Οχήματος</value>
+  </data>
+  <data name="TXT_CHECK_UPDATES" xml:space="preserve">
+    <value>Έλεγχος για Ενημερώσεις</value>
+  </data>
+  <data name="TXT_CITY" xml:space="preserve">
+    <value>Πόλη</value>
+  </data>
+  <data name="TXT_CONNECTIONS" xml:space="preserve">
+    <value>Συνδέσεις</value>
+  </data>
+  <data name="TXT_CONTACT_INFORMATION" xml:space="preserve">
+    <value>Πληροφορίες Επαφής</value>
+  </data>
+  <data name="TXT_COUNTRY" xml:space="preserve">
+    <value>Χώρα</value>
+  </data>
+  <data name="TXT_CREDIT" xml:space="preserve">
+    <value>Πόντοι</value>
+  </data>
+  <data name="TXT_DARK_MODE" xml:space="preserve">
+    <value>Εμφάνιση Νύχτας</value>
+  </data>
+  <data name="TXT_DEVICE" xml:space="preserve">
+    <value>Συσκευή</value>
+  </data>
+  <data name="TXT_DOWNLOADING" xml:space="preserve">
+    <value>Κατεβαίνει...</value>
+  </data>
+  <data name="TXT_EMAIL_ADDRESS" xml:space="preserve">
+    <value>Διεύθυνση Email</value>
+  </data>
+  <data name="TXT_ENGLISH" xml:space="preserve">
+    <value>Αγγλικά</value>
+  </data>
+  <data name="TXT_EXIT" xml:space="preserve">
+    <value>Έξοδος</value>
+  </data>
+  <data name="TXT_FILTER" xml:space="preserve">
+    <value>Φίλτρο</value>
+  </data>
+  <data name="TXT_FIRST_NAME" xml:space="preserve">
+    <value>Όνομα</value>
+  </data>
+  <data name="TXT_GREEK" xml:space="preserve">
+    <value>Ελληνικά</value>
+  </data>
+  <data name="TXT_GRID_CODE" xml:space="preserve">
+    <value>Κωδικός</value>
+  </data>
+  <data name="TXT_GRID_CREDIT" xml:space="preserve">
+    <value>Πόντοι</value>
+  </data>
+  <data name="TXT_GRID_FIRST_NAME" xml:space="preserve">
+    <value>Όνομα</value>
+  </data>
+  <data name="TXT_GRID_IS_GIFT" xml:space="preserve">
+    <value>Δώρο</value>
+  </data>
+  <data name="TXT_GRID_LAST_NAME" xml:space="preserve">
+    <value>Επίθετο</value>
+  </data>
+  <data name="TXT_GRID_QUANTITY" xml:space="preserve">
+    <value>Ποσότητα</value>
+  </data>
+  <data name="TXT_GRID_REQUEST_DATE" xml:space="preserve">
+    <value>Ημερομηνία</value>
+  </data>
+  <data name="TXT_GRID_REQUEST_TIME" xml:space="preserve">
+    <value>Ώρα</value>
+  </data>
+  <data name="TXT_GRID_TITLE" xml:space="preserve">
+    <value>Τίτλος</value>
+  </data>
+  <data name="TXT_GRID_UNIT" xml:space="preserve">
+    <value>Μονάδα</value>
+  </data>
+  <data name="TXT_HEADER_CUSTOMER_CREATED" xml:space="preserve">
+    <value>Εγγραφή Πελάτη επιτυχής</value>
+  </data>
+  <data name="TXT_HEADER_CUSTOMER_CREATION_CARD_FAILED" xml:space="preserve">
+    <value>Η κάρτα δεν έγινε δεκτή</value>
+  </data>
+  <data name="TXT_HEADER_CUSTOMER_CREATION_FAILED" xml:space="preserve">
+    <value>Η προσπάθεια απέτυχε</value>
+  </data>
+  <data name="TXT_HEADER_CUSTOMER_CREATION_REFERRAL_FAILED" xml:space="preserve">
+    <value>Η κάρτα σύστασης δεν έγινε δεκτή</value>
+  </data>
+  <data name="TXT_HEADER_LOADING_FAILED" xml:space="preserve">
+    <value>Η Φόρτωση Απέτυχε</value>
+  </data>
+  <data name="TXT_HEADER_LOADING_LAST_TRANSACTIONS" xml:space="preserve">
+    <value>Φόρτωση Συναλλαγών</value>
+  </data>
+  <data name="TXT_HEADER_LOGGING_IN" xml:space="preserve">
+    <value>Σύνδεση...</value>
+  </data>
+  <data name="TXT_HEADER_LOGIN_FAILED" xml:space="preserve">
+    <value>Η Φόρτωση Απέτυχε!</value>
+  </data>
+  <data name="TXT_HEADER_LOGOUT_NEEDED" xml:space="preserve">
+    <value>Απαιτείται Αποσύνδεση</value>
+  </data>
+  <data name="TXT_HEADER_SEARCHING_CUSTOMER" xml:space="preserve">
+    <value>Αναζήτηση Πελάτη</value>
+  </data>
+  <data name="TXT_HEADER_SELECT_CUSTOMER_BEFORE_TRANSACTION" xml:space="preserve">
+    <value>Δεν έχει γίνει επιλογή Πελάτη</value>
+  </data>
+  <data name="TXT_HEADER_SENDING_TRANSACTION_FAILED" xml:space="preserve">
+    <value>Αποτυχία Αποστολής Συναλλαγής</value>
+  </data>
+  <data name="TXT_HEADER_SENDING_TRANSACTION_ITEM_FAILED" xml:space="preserve">
+    <value>Αποτυχία Αποστολής Προϊόντος Συναλλαγής</value>
+  </data>
+  <data name="TXT_HEADER_SENDING_TRANSACTION_SUCCESSFUL" xml:space="preserve">
+    <value>Επιτυχής Συναλλαγή</value>
+  </data>
+  <data name="TXT_HEADER_UPDATE_FAILED" xml:space="preserve">
+    <value>Η Ενημέρωση Απέτυχε!</value>
+  </data>
+  <data name="TXT_LANDLINE_PHONE" xml:space="preserve">
+    <value>Σταθερό Τηλέφωνο</value>
+  </data>
+  <data name="TXT_LANGUAGE" xml:space="preserve">
+    <value>Γλώσσα</value>
+  </data>
+  <data name="TXT_LAST_NAME" xml:space="preserve">
+    <value>Επίθετο</value>
+  </data>
+  <data name="TXT_LAST_ONLINE_CONFIG" xml:space="preserve">
+    <value>Τελεταία δικτυακή ρύθμιση</value>
+  </data>
+  <data name="TXT_LAST_UPDATE" xml:space="preserve">
+    <value>Τελευταία Ενημέρωση</value>
+  </data>
+  <data name="TXT_LOADING_DATA" xml:space="preserve">
+    <value>Φόρτωση Δεδομένων</value>
+  </data>
+  <data name="TXT_LOGGING_IN" xml:space="preserve">
+    <value>Είσοδος...</value>
+  </data>
+  <data name="TXT_MESSAGE_CREDENTIALS_WRONG" xml:space="preserve">
+    <value>Τα στοιχεία εισόδου που εισάγατε ίσως ήταν λανθασμένα.</value>
+  </data>
+  <data name="TXT_MESSAGE_CUSTOMER_CREATED" xml:space="preserve">
+    <value>Ο πελάτης εγγράφηκε επιτυχώς.</value>
+  </data>
+  <data name="TXT_MESSAGE_CUSTOMER_CREATION_CARD_FAILED" xml:space="preserve">
+    <value>Η κάρτα που εισάγατε δεν έγινε δεκτή. Ίσως υπάρχει ήδη, ή έχει λανθασμένη μορφή.</value>
+  </data>
+  <data name="TXT_MESSAGE_CUSTOMER_CREATION_FAILED" xml:space="preserve">
+    <value>Η Εγγραφή Πελάτη απέτυχε!</value>
+  </data>
+  <data name="TXT_MESSAGE_CUSTOMER_CREATION_REFERRAL_FAILED" xml:space="preserve">
+    <value>Η κάρτα σύστασης που εισάγατε δεν έγινε δεκτή. Ίσως δεν υπάρχει, ή έχει λανθασμένη μορφή.</value>
+  </data>
+  <data name="TXT_MESSAGE_LOADING_FAILED" xml:space="preserve">
+    <value>Η φόρτωση δεδομένων δεν ήταν επιτυχής. Ελέγξτε τη σύνδεσή σας στο δίκτυο και τις ρυθμίσεις σύνδεσης.</value>
+  </data>
+  <data name="TXT_MESSAGE_LOADING_LAST_TRANSACTIONS" xml:space="preserve">
+    <value>Οι Συναλλαγές φορτώνονται, παρακαλώ περιμένετε...</value>
+  </data>
+  <data name="TXT_MESSAGE_LOGGING_IN" xml:space="preserve">
+    <value>Τα στοιχεία σας φορτώνονται. Παρακαλώ περιμένετε...</value>
+  </data>
+  <data name="TXT_MESSAGE_LOGOUT_NEEDED" xml:space="preserve">
+    <value>Για να αποθηκευτούν κάποιες από τις ρυθμίσεις σας, πρέπει να αποσυνδεθείτε!</value>
+  </data>
+  <data name="TXT_MESSAGE_SEARCHING_CUSTOMER" xml:space="preserve">
+    <value>Παρακαλώ περιμένετε, η αναζήτηση μπορεί να διαρκέσει μερικά δευτερόλεπτα...</value>
+  </data>
+  <data name="TXT_MESSAGE_SELECT_CUSTOMER_BEFORE_TRANSACTION" xml:space="preserve">
+    <value>Επιλέξτε Πελάτη πριν προχωρήσετε στη Συναλλαγή!</value>
+  </data>
+  <data name="TXT_MESSAGE_SENDING_TRANSACTION_FAILED" xml:space="preserve">
+    <value>Η συναλλαγή ακυρώθηκε!</value>
+  </data>
+  <data name="TXT_MESSAGE_SENDING_TRANSACTION_ITEM_FAILED" xml:space="preserve">
+    <value>Ένα από τα προϊόντα της συναλλαγής δεν απεστάλει επιτυχώς!</value>
+  </data>
+  <data name="TXT_MESSAGE_SENDING_TRANSACTION_SUCCESSFUL" xml:space="preserve">
+    <value>Η αποστολή της συναλλαγής ήταν επιτυχής!</value>
+  </data>
+  <data name="TXT_MESSAGE_UPDATE_FAILED_UKNOWN" xml:space="preserve">
+    <value>Η ενημέρωση απέτυχε για άγνωστο λόγο. Ενημερώστε τον διαχειριστή ή δοκιμάστε αργότερα.</value>
+  </data>
+  <data name="TXT_MOBILE_PHONE" xml:space="preserve">
+    <value>Κινητό Τηλέφωνο</value>
+  </data>
+  <data name="TXT_ONLINE_CONFIGURATION" xml:space="preserve">
+    <value>Δικτυακή Δύθμιση</value>
+  </data>
+  <data name="TXT_ONLINE_CONFIGURATION_URI" xml:space="preserve">
+    <value>URI Δικτυακής Ρύθμισης</value>
+  </data>
+  <data name="TXT_PASSWORD" xml:space="preserve">
+    <value>Κωδικός</value>
+  </data>
+  <data name="TXT_PERSONAL_INFORMATION" xml:space="preserve">
+    <value>Προσωπικές Πληρορφορίες</value>
+  </data>
+  <data name="TXT_PLEASE_WAIT" xml:space="preserve">
+    <value>Παρακαλώ Περιμένετε</value>
+  </data>
+  <data name="TXT_PLEASE_WAIT_LOG_IN" xml:space="preserve">
+    <value>Περιμένετε όσο τα δεδομένα σας φορτώνονται. Αυτό ίσως διαρκέσει μερικά δευτερόλεπτα.</value>
+  </data>
+  <data name="TXT_POSTAL_CODE" xml:space="preserve">
+    <value>Ταχυδρομ. Κωδ.</value>
+  </data>
+  <data name="TXT_PRINTING" xml:space="preserve">
+    <value>Εκτύπωση...</value>
+  </data>
+  <data name="TXT_REFERRAL_CARD" xml:space="preserve">
+    <value>Κάρτα Σύστασης</value>
+  </data>
+  <data name="TXT_REPORTS" xml:space="preserve">
+    <value>Αναφορές</value>
+  </data>
+  <data name="TXT_REPORT_AMOUNT" xml:space="preserve">
+    <value>POSO</value>
+  </data>
+  <data name="TXT_REPORT_CLIENT" xml:space="preserve">
+    <value>PELATIS</value>
+  </data>
+  <data name="TXT_REPORT_TIME" xml:space="preserve">
+    <value>ORA</value>
+  </data>
+  <data name="TXT_REPORT_TOTAL" xml:space="preserve">
+    <value>SYNOLO</value>
+  </data>
+  <data name="TXT_RESET_USER_SETTINGS" xml:space="preserve">
+    <value>Επαναφορά Ρυθμίσεων  Χρήστη</value>
+  </data>
+  <data name="TXT_SENDING_TRANSACTION" xml:space="preserve">
+    <value>Αποστολή Συναλλαγής</value>
+  </data>
+  <data name="TXT_SETTINGS" xml:space="preserve">
+    <value>Ρυθμίσσεις</value>
+  </data>
+  <data name="TXT_STORE" xml:space="preserve">
+    <value>Κατάστημα</value>
+  </data>
+  <data name="TXT_SYSTEM" xml:space="preserve">
+    <value>Σύστημα</value>
+  </data>
+  <data name="TXT_THEME" xml:space="preserve">
+    <value>Θέμα</value>
+  </data>
+  <data name="TXT_THERMAL_PRINTER" xml:space="preserve">
+    <value>Θερμικός Εκτυπωτής</value>
+  </data>
+  <data name="TXT_TRAY_EXIT" xml:space="preserve">
+    <value>Έξοδος</value>
+  </data>
+  <data name="TXT_TRAY_SETTINGS" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="TXT_USERNAME" xml:space="preserve">
+    <value>Όνομα Χρήστη</value>
+  </data>
+  <data name="TXT_VERSION" xml:space="preserve">
+    <value>Έκδοση</value>
+  </data>
+  <data name="TXT_VIEWTITLE_CUSTOMER_FILTERS" xml:space="preserve">
+    <value>Φίτρα Αναζήτησης</value>
+  </data>
+  <data name="TXT_VIEWTITLE_CUSTOMER_SELECTION" xml:space="preserve">
+    <value>Πελάτης</value>
+  </data>
+  <data name="VIEWTITLE_ABOUT" xml:space="preserve">
+    <value>Πληροφορίες</value>
+  </data>
+  <data name="VIEWTITLE_FIND_TRANSACTION" xml:space="preserve">
+    <value>Εύρεση Συναλλαγής</value>
+  </data>
+  <data name="VIEWTITLE_LAST_TRANSACTIONS" xml:space="preserve">
+    <value>ΤΕΛΕΥΤΑΙΕΣ ΣΥΝΑΛΛΑΓΕΣ</value>
+  </data>
+  <data name="VIEWTITLE_LOGIN" xml:space="preserve">
+    <value>ΕΙΣΟΔΟΣ</value>
+  </data>
+  <data name="VIEWTITLE_MAIN" xml:space="preserve">
+    <value>ΚΕΝΤΡΙΚΗ ΟΘΟΝΗ</value>
+  </data>
+  <data name="VIEWTITLE_MENU" xml:space="preserve">
+    <value>Μενού</value>
+  </data>
+  <data name="VIEWTITLE_NEW_CUSTOMER" xml:space="preserve">
+    <value>ΕΓΓΡΑΦΗ ΠΕΛΑΤΗ</value>
+  </data>
+  <data name="VIEWTITLE_NEW_TRANSACTION" xml:space="preserve">
+    <value>ΝΕΑ ΣΥΝΑΛΛΑΓΗ</value>
+  </data>
+  <data name="VIEWTITLE_REPORTS" xml:space="preserve">
+    <value>Αναφορές</value>
+  </data>
+  <data name="VIEWTITLE_SEARCH_CUSTOMER" xml:space="preserve">
+    <value>ΕΥΡΕΣΗ ΠΕΛΑΤΗ</value>
+  </data>
+  <data name="VIEWTITLE_SETTINGS" xml:space="preserve">
+    <value>ΡΥΘΜΙΣΕΙΣ</value>
+  </data>
+  <data name="VIEWTITLE_SETUP" xml:space="preserve">
+    <value>ΡΥΘΜΙΣΗ</value>
+  </data>
+  <data name="VIEWTITLE_TRANSACTION" xml:space="preserve">
+    <value>ΣΥΝΑΛΛΑΓΗ</value>
+  </data>
+  <data name="VIEWTITLE_UPDATE" xml:space="preserve">
+    <value>Ενημέρωση</value>
+  </data>
+</root>

@@ -1,0 +1,200 @@
+﻿<Controls:MetroWindow x:Class="Swizzl_POS.Views.NewTransactionView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Swizzl_POS.Views"
+        xmlns:p = "clr-namespace:Swizzl_POS.Properties"
+        mc:Ignorable="d"
+        xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
+        xmlns:iconPacks="http://metro.mahapps.com/winfx/xaml/iconpacks"
+        xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+                      
+        Title="{x:Static p:Strings.VIEWTITLE_NEW_TRANSACTION}"
+        GlowBrush="{DynamicResource AccentColorBrush}"
+        WindowStartupLocation="CenterScreen"
+        ShowTitleBar="True"   
+                     
+                      
+        MinHeight="600"
+        MinWidth="950"
+        WindowState="Maximized"
+
+                >
+
+    <Grid Margin="0,0,0,0">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="250"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+
+        <Grid Grid.Column="2" Grid.Row="0" Margin="5,5,5,5">
+            <DataGrid Name="dataGridCart" ItemsSource="{Binding CartList,Mode=TwoWay}" 
+                      SelectedItem="{Binding CartSelectedItem,Mode=TwoWay}"
+                      CanUserAddRows="False" CanUserDeleteRows="False" SelectionMode="Single"
+                      CanUserReorderColumns="True" CanUserResizeColumns="True"
+                      AutoGenerateColumns="False">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="{x:Static p:Strings.TXT_GRID_TITLE}" Binding="{Binding Good.Title}" IsReadOnly="True"/>
+                    <DataGridCheckBoxColumn Header="{x:Static p:Strings.TXT_GRID_IS_GIFT}" Binding="{Binding Good.IsGift}" IsReadOnly="True"/>
+                    <DataGridTextColumn Header="{x:Static p:Strings.TXT_GRID_UNIT}" Binding="{Binding CreditOffer.Unit}" IsReadOnly="True"/>
+                    <DataGridTextColumn Header="{x:Static p:Strings.TXT_GRID_QUANTITY}" Binding="{Binding Quantity}" IsReadOnly="True"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+
+        <Grid Grid.Column="0" Grid.Row="0" Margin="5,5,5,5">
+            <DataGrid Name="dataGridProducts" ItemsSource="{Binding GoodList,Mode=TwoWay}" 
+                      SelectedItem="{Binding GoodSelectedItem,Mode=TwoWay}"
+                      CanUserAddRows="False" CanUserDeleteRows="False" SelectionMode="Single"
+                      CanUserReorderColumns="True" CanUserResizeColumns="True"
+                      AutoGenerateColumns="False" SelectionChanged="dataGridProducts_SelectionChanged">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="{x:Static p:Strings.TXT_GRID_TITLE}" Binding="{Binding Good.Title}" IsReadOnly="True"/>
+                    <DataGridCheckBoxColumn Header="{x:Static p:Strings.TXT_GRID_IS_GIFT}" Binding="{Binding Good.IsGift}" IsReadOnly="True"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+
+
+        <Grid Height="Auto" Width="Auto" Grid.Column="0" Grid.Row="1" Margin="10,10,10,10">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="0.7*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            
+            <StackPanel Grid.Column="0">
+                <TextBlock Grid.Column="0" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Text="{x:Static p:Strings.TXT_FIRST_NAME}" FontSize="15"/>
+                <TextBlock Grid.Column="0" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Text="{x:Static p:Strings.TXT_LAST_NAME}" FontSize="15"/>
+                <TextBlock Grid.Column="0" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Text="{x:Static p:Strings.TXT_CREDIT}" FontSize="15"/>
+            </StackPanel>
+
+            <StackPanel Grid.Column="1">
+                <TextBlock Grid.Column="1" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Text="{Binding Customer.FirstName}" FontSize="15"/>
+                <TextBlock Grid.Column="1" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Text="{Binding Customer.LastName}" FontSize="15"/>
+                <TextBlock Grid.Column="1" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Text="{Binding Customer.Credit}" FontSize="15"/>
+                <TextBlock Grid.Column="1" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Text="{Binding Customer.VehicleSign1}" FontSize="15"/>
+                <TextBlock Grid.Column="1" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Text="{Binding Customer.VehicleSign2}" FontSize="15"/>
+                <TextBlock Grid.Column="1" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Text="{Binding Customer.VehicleSign3}" FontSize="15"/>
+            </StackPanel>
+
+
+        </Grid>
+        
+        
+
+        <Grid Grid.Column="2" Grid.Row="1" Margin="5,5,5,5">
+            <StackPanel VerticalAlignment="Center">
+                <Grid Height="50">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="100"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="50"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" Height="Auto" Width="Auto" HorizontalAlignment="Stretch" VerticalAlignment="Center" Text="{x:Static p:Strings.TXT_CARD}" FontSize="15"/>
+                    <TextBlock Grid.Column="1" Height="Auto" Width="Auto" HorizontalAlignment="Stretch" VerticalAlignment="Center" FontSize="16" Text="{Binding Path=Customer.Card,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"/>
+                    <Controls:Tile Name="tileEnterCard" Grid.Column="2"  Height="Auto" Width="Auto" Click="tileEnterCard_Click">
+                        <Grid Height="Auto" Width="Auto" VerticalAlignment="Center">
+                            <iconPacks:PackIconMaterial  Margin="0,0,0,0" Kind="Keyboard" />
+                        </Grid>
+                    </Controls:Tile>
+                </Grid>
+
+                <Grid Height="80" Width="Auto">
+                    
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="20"/>
+                        <ColumnDefinition Width="80"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="20"/>
+                        <ColumnDefinition Width="80"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="130"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Text="C:" FontSize="20"/>
+                    <TextBlock Grid.Column="1" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Text="{Binding Transaction.Credit}" FontSize="20"/>
+                    <TextBlock Grid.Column="3" Height="Auto" VerticalAlignment="Center" Width="Auto" HorizontalAlignment="Stretch" Foreground="#FF5AB448" Text="+" FontSize="20"/>
+                    <TextBlock Grid.Column="4" Height="Auto" VerticalAlignment="Center"  Width="Auto" HorizontalAlignment="Stretch" Text="{Binding Transaction.PositiveCredit}" FontSize="20" Foreground="#FF5AB448"/>
+                    <Controls:Tile Title="{x:Static p:Strings.BTN_FINISH_TRANSACTION}" HorizontalAlignment="Right"  Name="tileSendTransaction" Grid.Column="6"  IsEnabled="{Binding Path=BtnSendIsEnabled,Mode=TwoWay}" Height="Auto" Width="Auto" Click="tileSendTransaction_Click">
+                        <Grid Height="Auto" Width="Auto" VerticalAlignment="Center">
+                            <iconPacks:PackIconMaterial  Margin="0,0,0,15" Kind="Send" />
+                        </Grid>
+                    </Controls:Tile>
+                    
+                </Grid>
+
+            </StackPanel>
+        </Grid>
+        
+        
+        
+        
+        <Grid Grid.Column="1" Grid.Row="0">
+            <StackPanel VerticalAlignment="Center">
+                
+                <Grid Margin="5,5,5,5" Height="30">
+                    <mah:NumericUpDown Minimum="0"
+                            Maximum="10000"
+                            Interval="1"
+                            StringFormat="N2" 
+                            Height="Auto"
+                            Value="{Binding Quantity,Mode=TwoWay}"/>
+                </Grid>
+
+                <Grid Height="40" Margin="5,5,5,5">
+                    <Controls:SplitButton Name="splitBtnCreditOffer"  Grid.Column="1"  ItemsSource="{Binding GoodSelectedItem.CreditOfferList,Mode=TwoWay}" 
+                                VerticalContentAlignment="Center"
+                                Width="Auto" DisplayMemberPath="Unit" SelectedItem="{Binding Path=SelectedCreditOffer,Mode=TwoWay}" >
+                    </Controls:SplitButton>
+                </Grid>
+
+                <Grid Height="40">
+
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Controls:Tile Grid.Column="0" Height="Auto" Width="Auto" Name="tileAdd" Click="tileAdd_Click">
+                        <Grid Height="Auto" VerticalAlignment="Center">
+                            <iconPacks:PackIconMaterial  Margin="0,0,0,0" Kind="ArrowRight" />
+                        </Grid>
+                    </Controls:Tile>
+                    
+                    <Controls:Tile Grid.Column="1" Height="Auto" Width="Auto" Name="tileRemove" Click="tileRemove_Click">
+                        <Grid Height="Auto" VerticalAlignment="Center">
+                            <iconPacks:PackIconMaterial  Margin="0,0,0,0" Kind="Delete" />
+                        </Grid>
+                    </Controls:Tile>
+                    
+                </Grid>
+                
+                
+            </StackPanel>
+
+        </Grid>
+        
+    </Grid>
+
+
+    <Controls:MetroWindow.Flyouts>
+        <Controls:FlyoutsControl>
+            <Controls:Flyout Name="flyoutEnterCard" Header="{x:Static p:Strings.VIEWTITLE_MENU}" Position="Right" Width="300">
+                <StackPanel Margin="20,20,20,20">
+                    <TextBox Name="btnSettings" Height="50" ></TextBox>
+                    <Button Name="btnEnter" Height="50" Content="{x:Static p:Strings.TXT_EXIT}" ></Button>
+                </StackPanel>
+            </Controls:Flyout>
+        </Controls:FlyoutsControl>
+    </Controls:MetroWindow.Flyouts>
+
+</Controls:MetroWindow>

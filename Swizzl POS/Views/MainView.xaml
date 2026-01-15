@@ -1,0 +1,226 @@
+﻿<Controls:MetroWindow x:Class="Swizzl_POS.Views.MainView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Swizzl_POS.Views"
+        xmlns:p = "clr-namespace:Swizzl_POS.Properties"
+        mc:Ignorable="d"
+        xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
+        xmlns:iconPacks="http://metro.mahapps.com/winfx/xaml/iconpacks"
+                      
+        Title="{x:Static p:Strings.VIEWTITLE_MAIN}" Height="600" Width="800"
+        GlowBrush="{DynamicResource AccentColorBrush}"
+        WindowStartupLocation="CenterScreen"
+        ShowTitleBar="True"   
+        MinHeight="600"
+        MinWidth="800" ResizeMode="NoResize"
+        >
+
+    <Grid Margin="0,0,0,0">
+
+        <Grid Margin="0,0,0,0" >
+
+            <StackPanel Margin="0,0,0,0" VerticalAlignment="Center">
+
+                <!-- First Row -->
+                <StackPanel HorizontalAlignment="Stretch" Height="145">
+                    <Grid Margin="0,0,0,0" Height="145" HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="290" />
+                            <ColumnDefinition Width="145" />
+                        </Grid.ColumnDefinitions>
+
+
+                        <Controls:Tile Name="tileNewTransaction" Grid.Column="0" Title="{x:Static p:Strings.BTN_NEW_TRANSACTION}"
+                           Width="Auto"
+                           Height="Auto" 
+                           Margin="2.5,2.5,2.5,2.5" Click="tileNewTransaction_Click" >
+                            <Grid>
+                                <iconPacks:PackIconMaterial Width="30" Height="30" Margin="76,-24,-76,0" Kind="CurrencyEur" />
+                            </Grid>
+                        </Controls:Tile>
+
+
+                        <Controls:Tile Name="tileNewCustomer" Grid.Column="1" Title="{x:Static p:Strings.BTN_NEW_CUSTOMER}"
+                           Width="Auto"
+                           Height="Auto" 
+                           Margin="2.5,2.5,2.5,2.5" Click="tileNewCustomer_Click" >
+                            <Grid>
+                                <iconPacks:PackIconMaterial Width="30" Height="30" Margin="28,-25,-28,0" Kind="AccountPlus" />
+                            </Grid>
+                        </Controls:Tile>
+
+
+                    </Grid>
+
+                </StackPanel>
+
+
+                <!-- Second Row -->
+                <StackPanel HorizontalAlignment="Stretch" Height="145">
+                    <Grid Margin="0,0,0,0" Height="145" HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="145" />
+                            <ColumnDefinition Width="145" />
+                            <ColumnDefinition Width="145" />
+                        </Grid.ColumnDefinitions>
+
+
+                        <Controls:Tile Grid.Column="0" Title="{x:Static p:Strings.BTN_SEARCH_CUSTOMER}"
+                           Width="Auto"
+                           Height="Auto" 
+                           Margin="2.5,2.5,2.5,2.5" Name="tileSearchCustomer" Click="tileSearchCustomer_Click">
+                            <Grid>
+                                <iconPacks:PackIconMaterial Width="30" Height="30" Margin="28,-23,-28,0" Kind="AccountSearch" />
+                            </Grid>
+                        </Controls:Tile>
+
+
+                        <Controls:Tile Grid.Column="1" Title="{x:Static p:Strings.BTN_LAST_TRANSACTIONS}"
+                           Width="Auto"
+                           Height="Auto" 
+                           Margin="2.5,2.5,2.5,2.5" Name="tileLastTransactions" Click="tileLastTransactions_Click">
+                            <Grid>
+                                <iconPacks:PackIconMaterial Width="30" Height="30" Margin="28,-23,-28,0" Kind="FileCabinet" />
+                            </Grid>
+                        </Controls:Tile>
+
+
+                        <Controls:Tile Name="tileSettings" Grid.Column="2" Title="{x:Static p:Strings.BTN_SETTINGS}"
+                           Width="Auto"
+                           Height="Auto" 
+                           Margin="2.5,2.5,2.5,2.5" Click="tileSettings_Click" >
+                            <Grid>
+                                <iconPacks:PackIconMaterial Width="30" Height="30" Margin="28,-23,-28,0" Kind="Settings" />
+                            </Grid>
+                        </Controls:Tile>
+
+
+                    </Grid>
+
+                </StackPanel>
+
+
+
+                <!-- Third Row -->
+                <StackPanel HorizontalAlignment="Stretch" Height="145">
+                    <Grid Margin="0,0,0,0" Height="145" HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="145" />
+                            <ColumnDefinition Width="145" />
+                            <ColumnDefinition Width="145" />
+                        </Grid.ColumnDefinitions>
+
+                        <Controls:Tile Name="tileReports" Grid.Column="1" Title="{x:Static p:Strings.TXT_REPORTS}"
+                           Width="Auto"
+                           Height="Auto" 
+                           Margin="2.5,2.5,2.5,2.5" Click="tileReports_Click" >
+                            <Grid>
+                                <iconPacks:PackIconMaterial Width="30" Height="30" Margin="28,-23,-28,0" Kind="Printer" />
+                            </Grid>
+                        </Controls:Tile>
+
+                    </Grid>
+
+                </StackPanel>
+
+            </StackPanel>
+
+        </Grid>
+
+
+        <Grid Margin="0,0,0,0" HorizontalAlignment="Right" VerticalAlignment="Bottom" Width="40" Height="40" >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="14*"/>
+            </Grid.RowDefinitions>
+
+            <Controls:Tile Name="tileSideMenu"  Height="Auto" Width="Auto" Margin="0,0,0,0" Grid.Row="0"  Grid.RowSpan="1" Click="tileSideMenu_Click">
+                <Grid>
+                    <iconPacks:PackIconMaterial Width="Auto" Height="Auto" Kind="SettingsTransfer" Margin="0,0,0,0" />
+                </Grid>
+            </Controls:Tile>
+            <!--
+            <Button HorizontalAlignment="Left" Margin="0,0,0,0" VerticalAlignment="Top" Width="33" Height="33" RenderTransformOrigin="5.236,0.671" BorderThickness="0"  >
+                <Grid>
+                    <iconPacks:PackIconMaterial Width="32" Height="32" Kind="Settings" Margin="-5,-6,-7,-8" />
+                </Grid>
+            </Button>
+            <Button HorizontalAlignment="Left" Margin="40,0,0,0" VerticalAlignment="Top" Width="33" Height="33" RenderTransformOrigin="5.236,0.671" BorderThickness="0"  >
+                <Grid>
+                    <iconPacks:PackIconMaterial Width="32" Height="32" Kind="Power" Margin="-1,-6,-11,-8" />
+                </Grid>
+            </Button>
+            -->
+        </Grid>
+    </Grid>
+
+    <Controls:MetroWindow.Flyouts>
+        <Controls:FlyoutsControl>
+            
+            <Controls:Flyout Name="flyoutSideMenu" Header="{x:Static p:Strings.VIEWTITLE_MENU}" Position="Right" Width="300">
+                <StackPanel Margin="5,5,5,5">
+                    <Button Name="btnSettings" Margin="5,5,5,5" Height="50" Content="{x:Static p:Strings.BTN_SETTINGS}" Click="btnSettings_Click"></Button>
+                    <Button Name="btnLogout" Margin="5,5,5,5" Height="50" Content="{x:Static p:Strings.BTN_LOGOUT}" Click="btnLogout_Click"></Button>
+                    <Button Name="btnAbout" Margin="5,5,5,5" Height="50" Content="{x:Static p:Strings.BTN_ABOUT}" Click="btnAbout_Click"></Button>
+                    <Button Name="btnExit" Margin="5,5,5,5" Height="50" Content="{x:Static p:Strings.BTN_EXIT}" Click="btnExit_Click"></Button>
+                </StackPanel>
+            </Controls:Flyout>
+
+            <Controls:Flyout Name="flyoutReports" Header="{x:Static p:Strings.VIEWTITLE_REPORTS}" Position="Right" Width="300">
+                <StackPanel Margin="5,5,5,5">
+                    <Button Name="btnTransactionZetaPrintService" Margin="5,5,5,5" Height="50" Content="{x:Static p:Strings.BTN_PRINT_TRANSACTION_ZETA}" Click="btnTransactionZetaPrintService_Click"></Button>
+                </StackPanel>
+            </Controls:Flyout>
+
+            <Controls:Flyout Name="flyoutAbout" Header="{x:Static p:Strings.VIEWTITLE_ABOUT}" Position="Right" Width="500">
+                <Grid Margin="10,10,10,10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="130"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Text="Version"/>
+                        <TextBlock Text="Manufacturer"/>
+                        <TextBlock Text=".Net Version"/>
+                        <TextBlock Text="OS"/>
+                        <TextBlock Text="64 Bit"/>
+                        <TextBlock Text="Current Locale"/>
+                        <TextBlock Text="Contact"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="{Binding AboutVersion}"/>
+                        <TextBlock Text="{Binding AboutManufacturer}"/>
+                        <TextBlock Text="{Binding AboutDotNetVersion}"/>
+                        <TextBlock Text="{Binding AboutOS}"/>
+                        <TextBlock Text="{Binding AboutIs64Bit}"/>
+                        <TextBlock Text="{Binding AboutCurrLanguage}"/>
+                        <TextBlock Text="{Binding AboutContact}"/>
+                        <Button Name="btnAboutWebsite" Click="btnAboutWebsite_Click" Margin="0,5,5,5"  Content="Website" HorizontalAlignment="Left" Width="80" ></Button>
+                    </StackPanel>
+                    
+                    
+                </Grid>
+            </Controls:Flyout>
+            
+        </Controls:FlyoutsControl>
+    </Controls:MetroWindow.Flyouts>
+
+
+    <Window.Resources>
+
+        <ContextMenu x:Key="NotifierContextMenu"
+
+                    Placement="MousePoint">
+
+            <MenuItem Name="btnTraySettings" Header="{x:Static p:Strings.TXT_TRAY_SETTINGS}" Click="btnTraySettings_Click"/>
+
+            <MenuItem Name="btnTrayExit" Header="{x:Static p:Strings.TXT_TRAY_EXIT}" Click="btnTrayExit_Click"/>
+
+        </ContextMenu>
+
+    </Window.Resources>
+
+</Controls:MetroWindow>

@@ -1,0 +1,546 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BTN_ABOUT" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="BTN_CANCEL" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="BTN_CREATE_CUSTOMER" xml:space="preserve">
+    <value>Create</value>
+  </data>
+  <data name="BTN_CUSTOMER_START_TRANSACTION" xml:space="preserve">
+    <value>Start Transaction</value>
+  </data>
+  <data name="BTN_EXIT" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="BTN_FIND_CUSTOMER" xml:space="preserve">
+    <value>Find Customer</value>
+  </data>
+  <data name="BTN_FINISH" xml:space="preserve">
+    <value>Finish</value>
+  </data>
+  <data name="BTN_FINISH_TRANSACTION" xml:space="preserve">
+    <value>Finish</value>
+  </data>
+  <data name="BTN_LAST_TRANSACTIONS" xml:space="preserve">
+    <value>Last Transactions</value>
+  </data>
+  <data name="BTN_LOGIN" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="BTN_LOGOUT" xml:space="preserve">
+    <value>Logout</value>
+  </data>
+  <data name="BTN_NEW_CUSTOMER" xml:space="preserve">
+    <value>New Customer</value>
+  </data>
+  <data name="BTN_NEW_TRANSACTION" xml:space="preserve">
+    <value>New Transaction</value>
+  </data>
+  <data name="BTN_NEXT" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="BTN_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BTN_PREVIOUS" xml:space="preserve">
+    <value>Previous</value>
+  </data>
+  <data name="BTN_PRINT_TRANSACTION_ZETA" xml:space="preserve">
+    <value>Print Day's Transactions</value>
+  </data>
+  <data name="BTN_RELOAD_PRINTERS" xml:space="preserve">
+    <value>Reload Printer List</value>
+  </data>
+  <data name="BTN_RESET_USER_SETTINGS" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="BTN_SAVE" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="BTN_SEARCH" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="BTN_SEARCH_CUSTOMER" xml:space="preserve">
+    <value>Search Customer</value>
+  </data>
+  <data name="BTN_SETTINGS" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="BTN_SET_FILTER" xml:space="preserve">
+    <value>Set Filter</value>
+  </data>
+  <data name="BTN_TOGGLE_PRINT_AFTER_TRANSACTION" xml:space="preserve">
+    <value>Automated Transaction Printing</value>
+  </data>
+  <data name="CURRENT_LOCALE" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="DIALOG_HEADER_ENTER_CARD" xml:space="preserve">
+    <value>Card</value>
+  </data>
+  <data name="DIALOG_MESSAGE_ENTER_CARD" xml:space="preserve">
+    <value>Please Scan a Card or Enter it manually here.</value>
+  </data>
+  <data name="TXT_ADDRESS" xml:space="preserve">
+    <value>Address</value>
+  </data>
+  <data name="TXT_ADDRESS_INFORMATION" xml:space="preserve">
+    <value>Address</value>
+  </data>
+  <data name="TXT_API_ENDPOINT" xml:space="preserve">
+    <value>API Endpoint</value>
+  </data>
+  <data name="TXT_API_KEY" xml:space="preserve">
+    <value>API Key</value>
+  </data>
+  <data name="TXT_API_URL" xml:space="preserve">
+    <value>API Url</value>
+  </data>
+  <data name="TXT_APPEARANCE" xml:space="preserve">
+    <value>Appearance</value>
+  </data>
+  <data name="TXT_AUTO_UPDATE" xml:space="preserve">
+    <value>Auto Update</value>
+  </data>
+  <data name="TXT_CARD" xml:space="preserve">
+    <value>Card</value>
+  </data>
+  <data name="TXT_CARD_INFORMATION" xml:space="preserve">
+    <value>Card Details</value>
+  </data>
+  <data name="TXT_CAR_SIGN" xml:space="preserve">
+    <value>Car Sign</value>
+  </data>
+  <data name="TXT_CHECK_UPDATES" xml:space="preserve">
+    <value>Check for Updates</value>
+  </data>
+  <data name="TXT_CITY" xml:space="preserve">
+    <value>City</value>
+  </data>
+  <data name="TXT_CONNECTIONS" xml:space="preserve">
+    <value>Connections</value>
+  </data>
+  <data name="TXT_CONTACT_INFORMATION" xml:space="preserve">
+    <value>Contact Information</value>
+  </data>
+  <data name="TXT_COUNTRY" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="TXT_CREDIT" xml:space="preserve">
+    <value>Credit</value>
+  </data>
+  <data name="TXT_DARK_MODE" xml:space="preserve">
+    <value>Dark Mode</value>
+  </data>
+  <data name="TXT_DEVICE" xml:space="preserve">
+    <value>Device</value>
+  </data>
+  <data name="TXT_DOWNLOADING" xml:space="preserve">
+    <value>Downloading...</value>
+  </data>
+  <data name="TXT_EMAIL_ADDRESS" xml:space="preserve">
+    <value>Email Address</value>
+  </data>
+  <data name="TXT_ENGLISH" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="TXT_EXIT" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="TXT_FILTER" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="TXT_FIRST_NAME" xml:space="preserve">
+    <value>First Name</value>
+  </data>
+  <data name="TXT_GREEK" xml:space="preserve">
+    <value>Ελληνικά</value>
+  </data>
+  <data name="TXT_GRID_CODE" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="TXT_GRID_CREDIT" xml:space="preserve">
+    <value>Credit</value>
+  </data>
+  <data name="TXT_GRID_FIRST_NAME" xml:space="preserve">
+    <value>First Name</value>
+  </data>
+  <data name="TXT_GRID_IS_GIFT" xml:space="preserve">
+    <value>Gift</value>
+  </data>
+  <data name="TXT_GRID_LAST_NAME" xml:space="preserve">
+    <value>Last Name</value>
+  </data>
+  <data name="TXT_GRID_QUANTITY" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="TXT_GRID_REQUEST_DATE" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="TXT_GRID_REQUEST_TIME" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="TXT_GRID_TITLE" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="TXT_GRID_UNIT" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="TXT_HEADER_CUSTOMER_CREATED" xml:space="preserve">
+    <value>Customer Subscribed</value>
+  </data>
+  <data name="TXT_HEADER_CUSTOMER_CREATION_CARD_FAILED" xml:space="preserve">
+    <value>Card wasn't accepted</value>
+  </data>
+  <data name="TXT_HEADER_CUSTOMER_CREATION_FAILED" xml:space="preserve">
+    <value>Operation Failed</value>
+  </data>
+  <data name="TXT_HEADER_CUSTOMER_CREATION_REFERRAL_FAILED" xml:space="preserve">
+    <value>Referral Card wasn't accepted</value>
+  </data>
+  <data name="TXT_HEADER_LOADING_FAILED" xml:space="preserve">
+    <value>Loading Failed</value>
+  </data>
+  <data name="TXT_HEADER_LOADING_LAST_TRANSACTIONS" xml:space="preserve">
+    <value>Loading Transactions</value>
+  </data>
+  <data name="TXT_HEADER_LOGGING_IN" xml:space="preserve">
+    <value>Logging In...</value>
+  </data>
+  <data name="TXT_HEADER_LOGIN_FAILED" xml:space="preserve">
+    <value>Login Failed!</value>
+  </data>
+  <data name="TXT_HEADER_LOGOUT_NEEDED" xml:space="preserve">
+    <value>Logout Required</value>
+  </data>
+  <data name="TXT_HEADER_SEARCHING_CUSTOMER" xml:space="preserve">
+    <value>Searching Customer</value>
+  </data>
+  <data name="TXT_HEADER_SELECT_CUSTOMER_BEFORE_TRANSACTION" xml:space="preserve">
+    <value>No Customer Selected</value>
+  </data>
+  <data name="TXT_HEADER_SENDING_TRANSACTION_FAILED" xml:space="preserve">
+    <value>Failed Sending Transaction</value>
+  </data>
+  <data name="TXT_HEADER_SENDING_TRANSACTION_ITEM_FAILED" xml:space="preserve">
+    <value>Failed Sending Transaction Item</value>
+  </data>
+  <data name="TXT_HEADER_SENDING_TRANSACTION_SUCCESSFUL" xml:space="preserve">
+    <value>Transaction Successful</value>
+  </data>
+  <data name="TXT_HEADER_UPDATE_FAILED" xml:space="preserve">
+    <value>Update Failed!</value>
+  </data>
+  <data name="TXT_LANDLINE_PHONE" xml:space="preserve">
+    <value>Landline Phone</value>
+  </data>
+  <data name="TXT_LANGUAGE" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="TXT_LAST_NAME" xml:space="preserve">
+    <value>Last Name</value>
+  </data>
+  <data name="TXT_LAST_ONLINE_CONFIG" xml:space="preserve">
+    <value>Last Online Configuration</value>
+  </data>
+  <data name="TXT_LAST_UPDATE" xml:space="preserve">
+    <value>Last Update</value>
+  </data>
+  <data name="TXT_LOADING_DATA" xml:space="preserve">
+    <value>Loading Data</value>
+  </data>
+  <data name="TXT_LOGGING_IN" xml:space="preserve">
+    <value>Logging In...</value>
+  </data>
+  <data name="TXT_MESSAGE_CREDENTIALS_WRONG" xml:space="preserve">
+    <value>Your Login Credentianls might be wrong.</value>
+  </data>
+  <data name="TXT_MESSAGE_CUSTOMER_CREATED" xml:space="preserve">
+    <value>The Customer was subscribed successfully.</value>
+  </data>
+  <data name="TXT_MESSAGE_CUSTOMER_CREATION_CARD_FAILED" xml:space="preserve">
+    <value>The Card you entered wasn't Accepted. It might already exist or has incorrect format.</value>
+  </data>
+  <data name="TXT_MESSAGE_CUSTOMER_CREATION_FAILED" xml:space="preserve">
+    <value>The Customer Subscription failed!</value>
+  </data>
+  <data name="TXT_MESSAGE_CUSTOMER_CREATION_REFERRAL_FAILED" xml:space="preserve">
+    <value>The referral Card you entered wasn't Accepted. It might not Exist or has incorrect format.</value>
+  </data>
+  <data name="TXT_MESSAGE_LOADING_FAILED" xml:space="preserve">
+    <value>Loading Wasn't Successful. Please Check your Internet Connection or your Connection Settings.</value>
+  </data>
+  <data name="TXT_MESSAGE_LOADING_LAST_TRANSACTIONS" xml:space="preserve">
+    <value>Loading your last Transactions. This may take a few seconds.</value>
+  </data>
+  <data name="TXT_MESSAGE_LOGGING_IN" xml:space="preserve">
+    <value>Your data is being downloaded. This may take a few seconds...</value>
+  </data>
+  <data name="TXT_MESSAGE_LOGOUT_NEEDED" xml:space="preserve">
+    <value>A Logout is required for some of your settings to be applied!</value>
+  </data>
+  <data name="TXT_MESSAGE_SEARCHING_CUSTOMER" xml:space="preserve">
+    <value>Please wait, this might take a few seconds...</value>
+  </data>
+  <data name="TXT_MESSAGE_SELECT_CUSTOMER_BEFORE_TRANSACTION" xml:space="preserve">
+    <value>Please select a customer first!</value>
+  </data>
+  <data name="TXT_MESSAGE_SENDING_TRANSACTION_FAILED" xml:space="preserve">
+    <value>The Transaction was aborted!</value>
+  </data>
+  <data name="TXT_MESSAGE_SENDING_TRANSACTION_ITEM_FAILED" xml:space="preserve">
+    <value>One of the Transaction Items Failed Being Sent</value>
+  </data>
+  <data name="TXT_MESSAGE_SENDING_TRANSACTION_SUCCESSFUL" xml:space="preserve">
+    <value>Transaction was sent Successfully!</value>
+  </data>
+  <data name="TXT_MESSAGE_UPDATE_FAILED_UKNOWN" xml:space="preserve">
+    <value>The update failed for an uknown. Please inform your administrator about it or try again later.</value>
+  </data>
+  <data name="TXT_MOBILE_PHONE" xml:space="preserve">
+    <value>Mobile Phone</value>
+  </data>
+  <data name="TXT_ONLINE_CONFIGURATION" xml:space="preserve">
+    <value>Online Configuration</value>
+  </data>
+  <data name="TXT_ONLINE_CONFIGURATION_URI" xml:space="preserve">
+    <value>Online Configuration URI</value>
+  </data>
+  <data name="TXT_PASSWORD" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="TXT_PERSONAL_INFORMATION" xml:space="preserve">
+    <value>Personal Information</value>
+  </data>
+  <data name="TXT_PLEASE_WAIT" xml:space="preserve">
+    <value>Please Wait</value>
+  </data>
+  <data name="TXT_PLEASE_WAIT_LOG_IN" xml:space="preserve">
+    <value>Please wait while your data is loaded. This may take a few seconds.</value>
+  </data>
+  <data name="TXT_POSTAL_CODE" xml:space="preserve">
+    <value>Postal Code</value>
+  </data>
+  <data name="TXT_PRINTING" xml:space="preserve">
+    <value>Printing...</value>
+  </data>
+  <data name="TXT_REFERRAL_CARD" xml:space="preserve">
+    <value>Referral Card</value>
+  </data>
+  <data name="TXT_REPORTS" xml:space="preserve">
+    <value>Reports</value>
+  </data>
+  <data name="TXT_REPORT_AMOUNT" xml:space="preserve">
+    <value>AMOUNT</value>
+  </data>
+  <data name="TXT_REPORT_CLIENT" xml:space="preserve">
+    <value>CLIENT</value>
+  </data>
+  <data name="TXT_REPORT_TIME" xml:space="preserve">
+    <value>TIME</value>
+  </data>
+  <data name="TXT_REPORT_TOTAL" xml:space="preserve">
+    <value>TOTAL</value>
+  </data>
+  <data name="TXT_RESET_USER_SETTINGS" xml:space="preserve">
+    <value>Reset User Settings</value>
+  </data>
+  <data name="TXT_SENDING_TRANSACTION" xml:space="preserve">
+    <value>Sending Transaction</value>
+  </data>
+  <data name="TXT_SETTINGS" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="TXT_STORE" xml:space="preserve">
+    <value>Store</value>
+  </data>
+  <data name="TXT_SYSTEM" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="TXT_THEME" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="TXT_THERMAL_PRINTER" xml:space="preserve">
+    <value>Thermal Printer</value>
+  </data>
+  <data name="TXT_TRAY_EXIT" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="TXT_TRAY_SETTINGS" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="TXT_USERNAME" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="TXT_VERSION" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="TXT_VIEWTITLE_CUSTOMER_FILTERS" xml:space="preserve">
+    <value>Search Filters</value>
+  </data>
+  <data name="TXT_VIEWTITLE_CUSTOMER_SELECTION" xml:space="preserve">
+    <value>Customer</value>
+  </data>
+  <data name="VIEWTITLE_ABOUT" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="VIEWTITLE_FIND_TRANSACTION" xml:space="preserve">
+    <value>Find Transactions</value>
+  </data>
+  <data name="VIEWTITLE_LAST_TRANSACTIONS" xml:space="preserve">
+    <value>Last Transactions</value>
+  </data>
+  <data name="VIEWTITLE_LOGIN" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="VIEWTITLE_MAIN" xml:space="preserve">
+    <value>Main Screen</value>
+  </data>
+  <data name="VIEWTITLE_MENU" xml:space="preserve">
+    <value>Menu</value>
+  </data>
+  <data name="VIEWTITLE_NEW_CUSTOMER" xml:space="preserve">
+    <value>New Customer</value>
+  </data>
+  <data name="VIEWTITLE_NEW_TRANSACTION" xml:space="preserve">
+    <value>New Transaction</value>
+  </data>
+  <data name="VIEWTITLE_REPORTS" xml:space="preserve">
+    <value>Reports</value>
+  </data>
+  <data name="VIEWTITLE_SEARCH_CUSTOMER" xml:space="preserve">
+    <value>Search Customer</value>
+  </data>
+  <data name="VIEWTITLE_SETTINGS" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="VIEWTITLE_SETUP" xml:space="preserve">
+    <value>Setup</value>
+  </data>
+  <data name="VIEWTITLE_TRANSACTION" xml:space="preserve">
+    <value>Transaction</value>
+  </data>
+  <data name="VIEWTITLE_UPDATE" xml:space="preserve">
+    <value>Update</value>
+  </data>
+</root>

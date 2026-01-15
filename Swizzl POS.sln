@@ -1,0 +1,37 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29519.87
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Swizzl POS", "Swizzl POS\Swizzl POS.csproj", "{C8E8A8FF-A681-467A-84F7-83ADF988BAC1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{6907922C-04FC-49CE-918D-195B47B99778}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Swizzl POS Setup", "Swizzl POS Setup\Swizzl POS Setup.vdproj", "{1ADF4A34-9E19-4222-BEA5-42B482F80E51}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C8E8A8FF-A681-467A-84F7-83ADF988BAC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8E8A8FF-A681-467A-84F7-83ADF988BAC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8E8A8FF-A681-467A-84F7-83ADF988BAC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8E8A8FF-A681-467A-84F7-83ADF988BAC1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1ADF4A34-9E19-4222-BEA5-42B482F80E51}.Debug|Any CPU.ActiveCfg = Debug
+		{1ADF4A34-9E19-4222-BEA5-42B482F80E51}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C8E8A8FF-A681-467A-84F7-83ADF988BAC1} = {6907922C-04FC-49CE-918D-195B47B99778}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5D0F039D-44B6-444E-B8BB-9F97C38083BB}
+	EndGlobalSection
+EndGlobal
